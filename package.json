@@ -1,0 +1,32 @@
+{
+  "name": "repocheck",
+  "version": "0.1.0",
+  "description": "Repository hygiene checks: missing docs, committed secrets, oversized files, vendored dependencies",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "repocheck": "bin/repocheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "git",
+    "hygiene",
+    "linter",
+    "secrets",
+    "repository",
+    "devops"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
